@@ -19,4 +19,4 @@ REM Remove extension for output binary
 SET "OUTPUT_FILE=%~n1"
 
 REM Run the program in MSYS2 MinGW64
-D:\Edu_Softs\MSys2\usr\bin\bash.exe --login -i -c "cd '%MSYS2_DIR%' && skm g++ '%CPP_FILE%' -o '%OUTPUT_FILE%'.out && ./'%OUTPUT_FILE%'"
+D:\Edu_Softs\MSys2\usr\bin\bash.exe --login -i -c "cd '%MSYS2_DIR%' && skm g++ '%CPP_FILE%' -o '%OUTPUT_FILE%' && ./'%OUTPUT_FILE%'"
